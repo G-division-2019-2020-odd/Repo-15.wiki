@@ -39,10 +39,10 @@ c. machine should carve only one design at at time.
 
 |sl.no|objectives|
 |-----|-----|
-|1|Cube shaped wax |
-|2|Design "A" to be carved|
-|3|Machine made out of glass|
-
+|1|Safety|
+|2|Durable|
+|3|Cost efficient|
+|4|Userfriendly|
 * Problem definition version 1.1 basic definition
 Design a wax carving machine which should carve letter "A".The main objective of the machine should be to carve a single design at a time.
 
@@ -62,7 +62,7 @@ Goals can be ranked in order of decreasing value of importance and hence it is s
 1.2 Identify constraints
 1. Cost of the wax carving machine should not exceed Rs.3000
 2.Size of the wax used should be 2 in*2 in*1 in
-3.size of the wax carving machine should be 2feet*2feet
+3.size of the wax carving machine should be 2feet*2feet*2feet
 
 * Problem definition 1.2
 Design a wax carving machine that should have the dimensions as 2 feet*2 feet.The cost of the machine should not exceed Rs.3000. The wax used  should  be of 2 in*2 in*1 in size.
