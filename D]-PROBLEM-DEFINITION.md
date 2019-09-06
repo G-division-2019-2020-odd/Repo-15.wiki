@@ -59,10 +59,13 @@ PCC CHART(Pairwise Comparison Chart):
 Goals can be ranked in order of decreasing value of importance and hence it is safety, durable, cost efficient and userfriendly.
 
 
-1.2 Identify constraints
+1.2 Identify constraints:
+
 1. Cost of the wax carving machine should not exceed Rs.3000
+
 2.Size of the wax used should be 2 in*2 in*1 in
-3.size of the wax carving machine should be 2feet*2feet*2feet
+
+3.size of the wax carving machine should be 2 feet*2 feet*2 feet
 
 * Problem definition 1.2
 Design a wax carving machine that should have the dimensions as 2 feet*2 feet.The cost of the machine should not exceed Rs.3000. The wax used  should  be of 2 in*2 in*1 in size.
