@@ -46,6 +46,19 @@ c. machine should carve only one design at at time.
 * Problem definition version 1.1 basic definition
 Design a wax carving machine which should carve letter "A".The main objective of the machine should be to carve a single design at a time.
 
+* Prioritize the identified design objectives:
+PCC CHART(Pairwise Comparison Chart):
+
+|Goals|Safety| Durable |cost efficient| userfriendly|score|
+|-----|-----|------|------|------|------|
+|Safety|****|1|1|1|3|
+
+|Durable|0|****|1|1|2|
+
+|cost efficient|0|0|****|1|1|
+
+|userfriendly|0|0|0|****|0|
+
 
 1.2 Identify constraints
 1. Cost of the wax carving machine should not exceed Rs.3000
