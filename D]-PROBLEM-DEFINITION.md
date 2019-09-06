@@ -52,11 +52,8 @@ PCC CHART(Pairwise Comparison Chart):
 |Goals|Safety| Durable |cost efficient| userfriendly|score|
 |-----|-----|------|------|------|------|
 |Safety|****|1|1|1|3|
-
 |Durable|0|****|1|1|2|
-
 |cost efficient|0|0|****|1|1|
-
 |userfriendly|0|0|0|****|0|
 
 
