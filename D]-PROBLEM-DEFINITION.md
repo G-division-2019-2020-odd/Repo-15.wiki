@@ -56,6 +56,8 @@ PCC CHART(Pairwise Comparison Chart):
 |cost efficient|0|0|****|1|1|
 |userfriendly|0|0|0|****|0|
 
+Goals can be ranked in order of decreasing value of importance and hence it is safety, durable, cost efficient and userfriendly.
+
 
 1.2 Identify constraints
 1. Cost of the wax carving machine should not exceed Rs.3000
