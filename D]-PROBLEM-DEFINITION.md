@@ -26,7 +26,7 @@
 |Based on the cost competing products in market|Cost of the machine should be less than 3000|
 |Based on other wax carving machine in market|The machine should clean the waste particles automatically|
 
-1.1 #Prepare a list of design objectives
+1.1 ##Prepare a list of design objectives
 
 a. Machine should carve design "A"
 
@@ -35,7 +35,7 @@ b.Machine should be made out of glass
 c. machine should carve only one design at at time.
 
  
-#Identify clients objectives:
+##Identify clients objectives:
 
 |sl.no|objectives|
 |-----|-----|
@@ -47,7 +47,7 @@ c. machine should carve only one design at at time.
 Design a wax carving machine which should carve letter "A".The main objective of the machine should be to carve a single design at a time.
 
 
-1.2 #Identify constraints
+1.2 ##Identify constraints
 1. Cost of the wax carving machine should not exceed Rs.3000
 2.Size of the wax used should be 2in*2in*1in
 3.size of the wax carving machine should be 2feet*2feet
@@ -55,7 +55,7 @@ Design a wax carving machine which should carve letter "A".The main objective of
 #Problem definition 1.2
 Design a wax carving machine that should have the dimensions as 2feet*2feet.The cost of the machine should not exceed Rs.3000. The wax used  should  be of 2in*2in*1in size.
 
-#1.3 Identify the functions
+##1.3 Identify the functions
 a.The machine should work automatically.
 b.The machine should clean the waste particles automatically
 c.The machine should indicate the process completion
