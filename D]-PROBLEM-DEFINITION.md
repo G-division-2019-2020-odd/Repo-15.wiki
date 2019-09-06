@@ -1,10 +1,59 @@
 # PROBLEM DEFINITION
 ## CASE STUDY
-1. Need Statement:
-2. Designer:
-3. Clients:
-4. Users:
+1. Need Statement:Dearth of skilled labourers in creating wax sculptures is forcing automation to barge in. Various industries are looking forward for an automated solution for these need. 
+2. Designer:Neha, Prajwal, Doddabasappa, Hemanth
+3. Clients:Ms.Radhika
+4. Users:For industrial use
 
 |Slno.| Questions | Answers | Objective | Function | Constraints |
 |-----|-----------|---------|-----------|----------|-------------|
 |1|What design should the wax carving machine be able to carve?|'A' Shape|yes| | |
+|2|What should be the shape of the wax that has to be used?|cube|YES| | |
+|3|Should the machine work automatically?|yes| |yes| | |
+|4| Should the machine clean the waste particles automatically?|yes| |yes| |
+|5|How many designs should the machine be able to carve at one time?|1| yes| | |
+|6|What should be the dimensions of the wax carving machine?|2 feet* 2 feet| | |yes|
+|7|What should be the budget of the machine ?|less than 3000| | |yes|
+|8|should the machine stop automatically after the completion of process|yes|  |yes| |
+|9|should the machine be made of glass|yes|yes| | |
+|10|what should be the dimensions of wax used| 2in*2in*1in|  |  |yes|
+
+# Following was the information obtained through basic research and customer intaraction 
+
+|Observation and from Lit.Survey|Requirements|
+|-------|------|
+|Based on the dimensions of other wax carving machines the  dimensions of the wax carving machine should be |2 feet* 2feet|
+|Based on the cost competing products in market|Cost of the machine should be less than 3000|
+|Based on other wax carving machine in market|The machine should clean the waste particles automatically|
+
+1.1 #Prepare a list of desingn objectives
+a. Machine should carve desingn "A"
+b.Machine should be made out of glass
+c. machine should carve only one design at at time. 
+Identify clients objectives
+|sl.no|objectives|
+|-----|-----|
+|1|Cube shaped wax |
+|2|desingn "'A" to be carved|
+|3|Machine made out of glass|
+# Problem defination version 1.1 basic defination
+desingn a wax carving machine which should carve letter "A".The main objective of the machine should be to carve a single design at a time.
+
+
+
+ 
+ #PCC Chart(pair wise comparison chart)
+
+
+1.2 #identify constraints
+1. Cost of the wax carving machine should not exceed Rs3000
+2.Size of the wax used should be 2in*2in*1in
+3.size of the wax carving machine should be 2feet*2feet
+#Problem defination 1.2
+Design a wax carving machine that should have the dimensions as 2feet*2feet.The cost of the machine should not exceed Rs.3000. The wax used  should  be of 2in*2in*1in size.
+#1.3 Identify the functions
+a.The machine should work automatically.
+b.The machine should clean the waste particles automatically
+c.The machine should indicate the process completion
+Problem defination version 1.3
+Desingn a wax carving machine that should work automatically ,clean the waste particles produced during process and indicate the process completion
