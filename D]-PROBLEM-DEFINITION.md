@@ -18,7 +18,7 @@
 |9|should the machine be made of glass|yes|yes| | |
 |10|what should be the dimensions of wax used| 2in*2in*1in|  |  |yes|
 
-# Following was the information obtained through basic research and customer intaraction 
+# Following was the information obtained through basic research and customer interaction 
 
 |Observation and from Lit.Survey|Requirements|
 |-------|------|
@@ -26,9 +26,9 @@
 |Based on the cost competing products in market|Cost of the machine should be less than 3000|
 |Based on other wax carving machine in market|The machine should clean the waste particles automatically|
 
-1.1 #Prepare a list of desingn objectives
+1.1 #Prepare a list of design objectives
 
-a. Machine should carve desingn "A"
+a. Machine should carve design "A"
 
 b.Machine should be made out of glass
 
@@ -43,24 +43,22 @@ c. machine should carve only one design at at time.
 |2|Design "A" to be carved|
 |3|Machine made out of glass|
 
-# Problem defination version 1.1 basic defination
-desingn a wax carving machine which should carve letter "A".The main objective of the machine should be to carve a single design at a time.
+# Problem definition version 1.1 basic definition
+Design a wax carving machine which should carve letter "A".The main objective of the machine should be to carve a single design at a time.
 
 
-
- 
- #PCC Chart(pair wise comparison chart)
-
-
-1.2 #identify constraints
-1. Cost of the wax carving machine should not exceed Rs3000
+1.2 #Identify constraints
+1. Cost of the wax carving machine should not exceed Rs.3000
 2.Size of the wax used should be 2in*2in*1in
 3.size of the wax carving machine should be 2feet*2feet
-#Problem defination 1.2
+
+#Problem definition 1.2
 Design a wax carving machine that should have the dimensions as 2feet*2feet.The cost of the machine should not exceed Rs.3000. The wax used  should  be of 2in*2in*1in size.
+
 #1.3 Identify the functions
 a.The machine should work automatically.
 b.The machine should clean the waste particles automatically
 c.The machine should indicate the process completion
-Problem defination version 1.3
-Desingn a wax carving machine that should work automatically ,clean the waste particles produced during process and indicate the process completion
+
+Problem definition version 1.3
+Design a wax carving machine that should work automatically ,clean the waste particles produced during process and indicate the process completion.
