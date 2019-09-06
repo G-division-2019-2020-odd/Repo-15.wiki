@@ -16,13 +16,13 @@
 |7|What should be the budget of the machine ?|less than 3000| | |yes|
 |8|should the machine stop automatically after the completion of process|yes|  |yes| |
 |9|should the machine be made of glass|yes|yes| | |
-|10|what should be the dimensions of wax used| 2in*2in*1in|  |  |yes|
+|10|what should be the dimensions of wax used| 2 in*2 in*1 in|  |  |yes|
 
 # Following was the information obtained through basic research and customer interaction 
 
 |Observation and from Lit.Survey|Requirements|
 |-------|------|
-|Based on the dimensions of other wax carving machines the  dimensions of the wax carving machine should be |2 feet* 2feet|
+|Based on the dimensions of other wax carving machines the  dimensions of the wax carving machine should be |2 feet* 2 feet*2 feet|
 |Based on the cost competing products in market|Cost of the machine should be less than 3000|
 |Based on other wax carving machine in market|The machine should clean the waste particles automatically|
 
@@ -61,11 +61,11 @@ Goals can be ranked in order of decreasing value of importance and hence it is s
 
 1.2 Identify constraints
 1. Cost of the wax carving machine should not exceed Rs.3000
-2.Size of the wax used should be 2in*2in*1in
+2.Size of the wax used should be 2 in*2 in*1 in
 3.size of the wax carving machine should be 2feet*2feet
 
 * Problem definition 1.2
-Design a wax carving machine that should have the dimensions as 2feet*2feet.The cost of the machine should not exceed Rs.3000. The wax used  should  be of 2in*2in*1in size.
+Design a wax carving machine that should have the dimensions as 2 feet*2 feet.The cost of the machine should not exceed Rs.3000. The wax used  should  be of 2 in*2 in*1 in size.
 
 1.3 Identify the functions
 a.The machine should work automatically.
