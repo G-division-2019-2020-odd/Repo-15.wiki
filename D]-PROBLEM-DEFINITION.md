@@ -12,7 +12,7 @@
 |3|Should the machine work automatically?|yes| |yes| | |
 |4| Should the machine clean the waste particles automatically?|yes| |yes| |
 |5|How many designs should the machine be able to carve at one time?|1| yes| | |
-|6|What should be the dimensions of the wax carving machine?|2 feet* 2 feet| | |yes|
+|6|What should be the dimensions of the wax carving machine?|2 feet* 2 feet*2 feet| | |yes|
 |7|What should be the budget of the machine ?|less than 3000| | |yes|
 |8|should the machine stop automatically after the completion of process|yes|  |yes| |
 |9|should the machine be made of glass|yes|yes| | |
