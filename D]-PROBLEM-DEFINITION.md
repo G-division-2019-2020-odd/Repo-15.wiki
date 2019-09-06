@@ -29,8 +29,11 @@
 1.1 #Prepare a list of desingn objectives
 
 a. Machine should carve desingn "A"
+
 b.Machine should be made out of glass
+
 c. machine should carve only one design at at time.
+
  
 #Identify clients objectives:
 
