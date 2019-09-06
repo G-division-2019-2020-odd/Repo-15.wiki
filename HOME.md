@@ -1,4 +1,4 @@
-##TEAM 15
+## TEAM 15 : WAX CARVING MACHINE
 
 | Sl No. | Name | USN | Roll No. |
 |--------|------|-----|----------|
