@@ -29,13 +29,16 @@
 1.1 #Prepare a list of desingn objectives
 a. Machine should carve desingn "A"
 b.Machine should be made out of glass
-c. machine should carve only one design at at time. 
-Identify clients objectives
+c. machine should carve only one design at at time.
+ 
+#Identify clients objectives:
+
 |sl.no|objectives|
 |-----|-----|
 |1|Cube shaped wax |
-|2|desingn "'A" to be carved|
+|2|Design "A" to be carved|
 |3|Machine made out of glass|
+
 # Problem defination version 1.1 basic defination
 desingn a wax carving machine which should carve letter "A".The main objective of the machine should be to carve a single design at a time.
 
