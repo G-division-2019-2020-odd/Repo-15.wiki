@@ -27,6 +27,7 @@
 |Based on other wax carving machine in market|The machine should clean the waste particles automatically|
 
 1.1 #Prepare a list of desingn objectives
+
 a. Machine should carve desingn "A"
 b.Machine should be made out of glass
 c. machine should carve only one design at at time.
