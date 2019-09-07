@@ -9,5 +9,5 @@ Waxes come in a wide variety of shapes:blocks , sheets,rods and tubes, and in re
                          
 ![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/WhatsApp%20Image%202019-09-06%20at%202.11.57%20PM.jpeg)    
 
-                                     
+ ![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/WhatsApp%20Image%202019-09-06%20at%2014.11.56.jpeg)                                    
                                       
