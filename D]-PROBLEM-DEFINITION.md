@@ -16,7 +16,7 @@
 |7|What should be the budget of the machine ?|less than 3000| | |yes|
 |8|should the machine stop automatically after the completion of process|yes|  |yes| |
 |9|should the machine be made of glass|yes|yes| | |
-|10|what should be the dimensions of wax used| 2 in*2 in*1 in|  |  |yes|
+|10|what should be the dimensions of wax used|2in*2in*1in|  |  |yes|
 
 # Following was the information obtained through basic research and customer interaction 
 
