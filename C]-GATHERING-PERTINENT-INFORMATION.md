@@ -22,5 +22,6 @@ Waxes come in a wide variety of shapes:blocks , sheets,rods and tubes, and in re
 # Machine jewelery wax, Deskproto
  ![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/WhatsApp%20Image%202019-09-06%20at%2014.11.56.jpeg)                                    
 Reasons to select deskproto for the the toolpaths were that deskproto does the job quickly and that the deskproto is very flexible.These toolpaths werw plain XYZ toolpaths, even with the wax model on the rotatory fixture
-# Carving wax and Jewellery wax carving tools 
-   ![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/WhatsApp%20Image%202019-09-08%20at%2000.52.25.jpeg)                               
+# Wax carving kit
+   ![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/WhatsApp%20Image%202019-09-08%20at%2000.52.25.jpeg)
+Different type of tools are wax saw blades,Ferris flat sided wax tube,professional wax ring stick, max wax heat pen with 1 tip,ferris wax block,blue,asoorted sliced,ferris vigor wax wire assortment, ferris mould a wax tub 1 lb, red, soft grade,wax carving tolls with a set of six,ferris round wax tube with centered hole.
