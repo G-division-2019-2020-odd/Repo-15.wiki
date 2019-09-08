@@ -73,7 +73,7 @@ Goals can be ranked in order of decreasing value of importance and hence it is s
 
 ### 1.2 Identify constraints:
 
-1. Cost of the wax carving machine should not exceed Rs.3000
+1.Cost of the wax carving machine should not exceed Rs.3000
 
 2.Size of the wax used should be 2 in*2 in*1 in
 
