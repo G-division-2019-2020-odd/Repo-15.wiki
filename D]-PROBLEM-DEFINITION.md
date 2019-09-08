@@ -22,6 +22,7 @@
 |13|What should be the minimum period for required for carving the wax|less than 1 month| |  |yes|
 |14|Would you like to control machine by your mobile phones|yes|  |   |yes|
 |15|Should the machine should be movable or it should be fixed in one place|the machine should be movable|yes|  |  |
+|16|Should the left over wax can be reused|it should be collected in a container|  |yes|  |
 
 ### Following was the information obtained through basic research and customer interaction 
 
