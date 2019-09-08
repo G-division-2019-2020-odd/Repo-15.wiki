@@ -24,5 +24,7 @@ Reasons to select deskproto for the the toolpaths were that deskproto does the j
 # Wax carving kit 
    ![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/WhatsApp%20Image%202019-09-08%20at%2000.52.25.jpeg) 
 Wax saw blades,ferris flat sided wax,professional wax ring stick,max wax heat pen with 1 tip,ferris wax block,wax filesecnomy set of six,ferris mould a wax tub
+
 ## ADVANTAGES OF A WAX CARVING MACHINE:
-Carving wax is an excellent medium for jewelry making, expand
+Carving wax is an excellent medium for jewelry making, expanding your jewelry design range by using the lost wax method.
+Casting is the most important method of commercial jewelry production. Even for small workshops, lost-wax casting is often the fastest method for creating a jewelry piece, especially if there is any complexity to it. However, one thing what jewelers forget when carving wax models for lost-wax casting is just how different wax is from metals. They often use techniques and tools designed for working with metal for carving wax, even when it does not make sense to do so. By approaching wax as wax, not metal, jewelers can come up with new and faster ways of creating wax models for casting. There are several tools that can carve wax but its more time and requires more manual work. Therefore it has become very necessary to have wax carving machines which can carve wax in limited duration and can also reduce the manual work.
