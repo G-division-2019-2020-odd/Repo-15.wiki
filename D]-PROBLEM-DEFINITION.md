@@ -15,7 +15,7 @@
 |6|What should be the dimensions of the wax carving machine?|2 feet* 2 feet*2 feet| | |yes|
 |7|What should be the budget of the machine ?|less than 3000| | |yes|
 |8|should the machine stop automatically after the completion of process|yes|yes  |  | |
-|9|should the machine be made of glass|yes|yes| | |
+|9|should the machine be covered with the glass such that its operation should be vissible to you|yes|yes | | |
 |10|what should be the dimensions of wax used|2 inch*2 inch*1 inch|  |  |yes|
 |11|Should the machine be user friendly|yes|yes|  |  |
 |12|What should be the source of the energy of the machine|Electricity|yes|  |  |
