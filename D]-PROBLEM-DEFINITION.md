@@ -52,6 +52,7 @@ d.Minimal amount of the time should be required for carving.
 |2|Durable|
 |3|Cost efficient|
 |4|Userfriendly|
+|5|Time managment| 
 
 ###  Problem definition version 1.1 basic definition
 Design a wax carving machine which should carve letter "A".The main objective of the machine should be to carve a single design at a time.
