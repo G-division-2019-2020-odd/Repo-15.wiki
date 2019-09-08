@@ -42,6 +42,8 @@ b.Machine should be user friendly.
 c.It should run on electricity.
 
 d.Minimal amount of the time should be required for carving.
+
+e.The minimum period for carving the wax should be one month
  
 ###  Identify clients objectives:
 
