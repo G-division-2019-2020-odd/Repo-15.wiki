@@ -18,8 +18,8 @@
 |9|should the machine be covered with the glass such that its operation should be vissible|yes|yes | | |
 |10|what should be the dimensions of wax used|2inX2inX*1in|  |  |yes|
 |11|Should the machine be user friendly|yes|yes|  |  |
-|12|What should be the source of the energy of the machine|Electricity|yes|  |  |
-|13|What should be the minimum period for required for carving the wax|less than 1 month| |  |yes|
+|12|What should be the source of the energy of the machine?|Electricity|yes|  |  |
+|13|What should be the minimum period for required for carving the wax?|less than 15 minutes| |  |yes|
 |14|Would you like to control machine by your mobile phones|yes|  |yes| |
 |15|Should the machine should be movable or it should be fixed in one place|the machine should be movable|yes|  |  |
 |16|Should the left over wax can be reused|it should be collected in a container|  |yes|  |
@@ -52,7 +52,7 @@ d.Minimal amount of the time should be required for carving.
 |2|Durable|
 |3|Cost efficient|
 |4|Userfriendly|
-|5|It runs on the electricity|
+
 ###  Problem definition version 1.1 basic definition
 Design a wax carving machine which should carve letter "A".The main objective of the machine should be to carve a single design at a time.
 
