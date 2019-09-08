@@ -15,7 +15,7 @@ Waxes come in a wide variety of shapes:blocks , sheets,rods and tubes, and in re
 Carving wax is a smooth, non-brittle wax designed for carving and/or machining. Although the formulas for most commercial waxes are proprietary, most suppliers will state that hard waxes are some blend of waxes and plastics. This family of waxes has a hardness and consistency of plastic or softer wood. They can be cut or carved with knives, files and rotary or machine tools. To illustrate the usefulness of this type of wax, if one were to get a candle, mount it on a lathe and feed a tool into it, the wax wood slough off like butter, stick to the tool and make a mess, hard wax, on the other hand will machine more like soft aluminum, giving fine edges and a fine finish if worked properly.
 Wax is softer than metal so it we can use poor quality tools on it with positive results. We can use hobby carving tools and scrapping tools. needle files, hand files, and rasps that would wear out quickly on metal retain their cutting edges perfectly when kept just for wax carving. A pipe cleaning or scrapping tool can be used for boring out large holes in wax, as can large reamers are used for sheet metal work.
                              
-     # Engraving a wax pendent with CNC milling machine/Engraving machine/Router High-Z CNC STEP                    
+ # Engraving a wax pendent with CNC milling machine/Engraving machine/Router High-Z CNC STEP                    
 ![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/WhatsApp%20Image%202019-09-06%20at%202.11.57%20PM.jpeg) 
    
 # Machine jewelery wax, Deskproto
