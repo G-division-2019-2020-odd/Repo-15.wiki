@@ -26,8 +26,8 @@
 |17|What should be the weight of the machine|5-6 kg|  |  |yes|
 ### Following was the information obtained through basic research and customer interaction 
 
-|Observation and from Lit.Survey|Requirements|
-|-------|------|
+ |Observation and from Lit.Survey|Requirements|
+ |-------|------|
 * |Based on the dimensions of other wax carving machines the  dimensions of the wax carving machine should be |2 feet* 2 feet*2 feet|
 * |Based on the cost competing products in market|Cost of the machine should be less than 3000|
 * |Based on other wax carving machine in market|The machine should clean the waste particles automatically|
