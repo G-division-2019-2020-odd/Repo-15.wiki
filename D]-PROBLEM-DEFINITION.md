@@ -34,12 +34,13 @@
  |What should be the weight of the machine|5-6 kg|
 ### 1.1 Prepare a list of design objectives
 
-a. Machine should carve design "A"
+a. Machine should be safe.
 
-b.Machine should be made out of glass
+b.Machine should be user friendly.
 
-c. machine should carve only one design at at time.
+c.It should run on electricity.
 
+d.Minimal amount of the time should be required for carving.
  
 ###  Identify clients objectives:
 
@@ -49,6 +50,7 @@ c. machine should carve only one design at at time.
 |2|Durable|
 |3|Cost efficient|
 |4|Userfriendly|
+|5|It runs on the electricity|
 ###  Problem definition version 1.1 basic definition
 Design a wax carving machine which should carve letter "A".The main objective of the machine should be to carve a single design at a time.
 
