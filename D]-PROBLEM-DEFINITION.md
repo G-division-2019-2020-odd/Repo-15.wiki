@@ -20,7 +20,7 @@
 |11|Should the machine be user friendly|yes|yes|  |  |
 |12|What should be the source of the energy of the machine|Electricity|yes|  |  |
 |13|What should be the minimum period for required for carving the wax|less than 1 month| |  |yes|
-|14|Would you like to control machine by your mobile phones|yes|  |   |yes|
+|14|Would you like to control machine by your mobile phones|yes|  |yes| |
 |15|Should the machine should be movable or it should be fixed in one place|the machine should be movable|yes|  |  |
 |16|Should the left over wax can be reused|it should be collected in a container|  |yes|  |
 |17|What should be the weight of the machine|5-6 kg|  |  |yes|
@@ -76,7 +76,7 @@ Goals can be ranked in order of decreasing value of importance and hence it is s
 
 3.size of the wax carving machine should be 2 feet*2 feet*2 feet
 
-4.
+4.The weight of the machine should be 5-6 kg
 
 ###  Problem definition 1.2
 Design a wax carving machine that should have the dimensions as 2 feet*2 feet.The cost of the machine should not exceed Rs.3000. The wax used  should  be of 2 in*2 in*1 in size.
