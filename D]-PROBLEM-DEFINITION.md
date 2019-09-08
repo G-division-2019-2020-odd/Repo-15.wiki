@@ -7,24 +7,25 @@
 
 |Slno.| Questions | Answers | Objective | Function | Constraints |
 |-----|-----------|---------|-----------|----------|-------------|
-|1|What design should the wax carving machine be able to carve?|'A' Shape|yes| | |
-|2|What should be the shape of the wax that has to be used?|cube|yes| | |
+|1|What design should the wax carving machine be able to carve?|'A' Shape| |yes| |
+|2|What should be the shape of the wax that has to be used?|cube| | | yes|
 |3|Should the machine work automatically?|yes| |yes| | |
 |4| Should the machine clean the waste particles automatically?|yes| |yes| |
 |5|How many designs should the machine be able to carve at one time?|1| yes| | |
 |6|What should be the dimensions of the wax carving machine?|2 feet* 2 feet*2 feet| | |yes|
 |7|What should be the budget of the machine ?|less than 3000| | |yes|
 |8|should the machine stop automatically after the completion of process|yes|yes  |  | |
-|9|should the machine be covered with the glass such that its operation should be vissible|yes|yes | | |
+|9|should the machine be covered with the glass such that its operation should be visible?|yes|yes | | |
 |10|what should be the dimensions of wax used|2inX2inX*1in|  |  |yes|
-|11|Should the machine be user friendly|yes|yes|  |  |
+|11|Should the machine be user friendly?|yes|yes|  |  |
 |12|What should be the source of the energy of the machine?|Electricity|yes|  |  |
-|13|What should be the minimum period for required for carving the wax?|less than 15 minutes| |  |yes|
-|14|Would you like to control machine by your mobile phones|yes|  |yes| |
-|15|Should the machine should be movable or it should be fixed in one place|the machine should be movable|yes|  |  |
-|16|Should the left over wax can be reused|it should be collected in a container|  |yes|  |
-|17|What should be the weight of the machine|5-6 kg|  |  |yes|
-|18|What should be the minimum warranty for the machine|1 year|  |  |yes|
+|13|What should be the minimum period taken for carving the wax?|less than 15 minutes| |  |yes|
+|14|Would you like to control machine by your mobile phones?|yes|  |yes| |
+|15|Should the machine be movable or it should be fixed in one place?|the machine should be movable|yes|  |  |
+|16|Should the left over wax be reused|it should be collected in a container|  |yes|  |
+|17|What should be the weight of the machine?|5-6 kg|  |  |yes|
+|18|What should be the minimum warranty of the machine?|5 years|  |  |yes|
+
 ### Following was the information obtained through basic research and customer interaction 
 
  |Observation and from Lit.Survey|Requirements|
@@ -89,6 +90,7 @@ Design a wax carving machine that should have the dimensions as 2 feet*2 feet.Th
 a.The machine should work automatically.
 b.The machine should clean the waste particles automatically
 c.The machine should indicate the process completion
-
+d.The machine should be able to carve the letter 'A'
+e.The machine should be able to store the reminant wax in a container
 ###  Problem definition version 1.3
 Design a wax carving machine that should work automatically ,clean the waste particles produced during process and indicate the process completion.
