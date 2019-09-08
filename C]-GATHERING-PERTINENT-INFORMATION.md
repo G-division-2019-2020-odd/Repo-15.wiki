@@ -24,6 +24,6 @@ Wax is softer than metal so it we can use poor quality tools on it with positive
 Reasons to select deskproto for the the toolpaths were that deskproto does the job quickly and that the deskproto is very flexible.These toolpaths werw plain XYZ toolpaths, even with the wax model on the rotatory fixture
 # Wax carving kit 
    ![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/WhatsApp%20Image%202019-09-08%20at%2000.52.25.jpeg) 
-
+Wax saw blades,ferris flat sided wax,professional wax ring stick,max wax heat pen with 1 tip,ferris wax block,wax filesecnomy set of six,ferris mould a wax tub
 ## ADVANTAGES OF A WAX CARVING MACHINE:
 Carving wax is an excellent medium for jewelry making, expand
