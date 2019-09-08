@@ -86,11 +86,18 @@ Goals can be ranked in order of decreasing value of importance and hence it is s
 ###  Problem definition 1.2
 Design a wax carving machine that should have the dimensions as 2 feet*2 feet.The cost of the machine should not exceed Rs.3000. The wax used  should  be of 2 in*2 in*1 in size,The weight of the machine should weigh 5-6 kgs
 
-### 1.3 Identify the functions
+### 1.3 Identify the functions:
+
 a.The machine should work automatically.
+
 b.The machine should clean the waste particles automatically
+
 c.The machine should indicate the process completion
+
 d.The machine should be able to carve the letter 'A'
+
 e.The machine should be able to store the reminant wax in a container
+
+
 ###  Problem definition version 1.3
 Design a wax carving machine that should work automatically ,clean the waste particles produced during process and indicate the process completion.
