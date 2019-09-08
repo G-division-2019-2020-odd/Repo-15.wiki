@@ -82,7 +82,7 @@ Goals can be ranked in order of decreasing value of importance and hence it is s
 5.The mimimum period for carving the wax is one month
 
 ###  Problem definition 1.2
-Design a wax carving machine that should have the dimensions as 2 feet*2 feet.The cost of the machine should not exceed Rs.3000. The wax used  should  be of 2 in*2 in*1 in size.
+Design a wax carving machine that should have the dimensions as 2 feet*2 feet.The cost of the machine should not exceed Rs.3000. The wax used  should  be of 2 in*2 in*1 in size,The weight of the machine should weigh 5-6 kgs
 
 ### 1.3 Identify the functions
 a.The machine should work automatically.
