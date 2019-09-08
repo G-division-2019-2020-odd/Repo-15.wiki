@@ -22,7 +22,7 @@ Wax is softer than metal so it we can use poor quality tools on it with positive
 # Machine jewelery wax, Deskproto
  ![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/WhatsApp%20Image%202019-09-06%20at%2014.11.56.jpeg)                                    
 Reasons to select deskproto for the the toolpaths were that deskproto does the job quickly and that the deskproto is very flexible.These toolpaths werw plain XYZ toolpaths, even with the wax model on the rotatory fixture
-# Carving wax and Jewellery wax carving tools 
+# Wax carving kit 
    ![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/WhatsApp%20Image%202019-09-08%20at%2000.52.25.jpeg) 
 
 ## ADVANTAGES OF A WAX CARVING MACHINE:
