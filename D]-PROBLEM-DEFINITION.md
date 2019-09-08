@@ -21,6 +21,7 @@
 |12|What should be the source of the energy of the machine|Electricity|yes|  |  |
 |13|What should be the minimum period for required for carving the wax|less than 1 month| |  |yes|
 |14|Would you like to control machine by your mobile phones|yes|  |   |yes|
+|15|Should the machine should be movable or it should be fixed in one place|the machine should be movable|yes|  |  |
 
 ### Following was the information obtained through basic research and customer interaction 
 
