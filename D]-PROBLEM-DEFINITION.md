@@ -19,7 +19,7 @@
 |10|what should be the dimensions of wax used|2 inch*2 inch*1 inch|  |  |yes|
 |11|Should the machine be user friendly|yes|yes|  |  |
 |12|What should be the source of the energy of the machine|Electricity|yes|  |  |
-|13|What should be the minimum period for required for carving the machine|less than 1 month| |  |yes|
+|13|What should be the minimum period for required for carving the wax|less than 1 month| |  |yes|
 ### Following was the information obtained through basic research and customer interaction 
 
 |Observation and from Lit.Survey|Requirements|
