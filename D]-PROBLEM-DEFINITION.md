@@ -8,7 +8,7 @@
 |Slno.| Questions | Answers | Objective | Function | Constraints |
 |-----|-----------|---------|-----------|----------|-------------|
 |1|What design should the wax carving machine be able to carve?|'A' Shape| |yes| |
-|2|What should be the shape of the wax that has to be used?|cube| | | yes|
+|2|What should be the shape of the wax that has to be used?|candle| | | yes|
 |3|Should the machine work automatically?|yes| |yes| | |
 |4| Should the machine clean the waste particles automatically?|yes| |yes| |
 |5|How many designs should the machine be able to carve at one time?|1| yes| | |
@@ -17,15 +17,13 @@
 |8|should the machine stop automatically after the completion of process|yes| |yes| |
 |9|should the machine be covered with the glass such that its operation should be visible?|yes|yes | | |
 |10|what should be the dimensions of wax used|2inX2inX*1in|  |  |yes|
-|11|Should the machine be user friendly?|yes|yes|  |  |
-|12|What should be the source of the energy of the machine?|Electricity|yes|  |  |
-|13|What should be the minimum period taken for carving the wax?|less than 15 minutes| |  |yes|
-|14|Would you like to control machine by your mobile phones?|yes|  |yes| |
-|15|Should the machine be movable or it should be fixed in one place?|the machine should be movable|yes|  |  |
-|16|Should the left over wax be reused|it should be collected in a container|  |yes|  |
-|17|What should be the weight of the machine?|5-6 kg|  |  |yes|
-|18|What should be the minimum warranty of the machine?|5 years|  |  |yes|
-|19|Should the machine be able to withstand any damages and pressure?
+|11|Should the machine be user friendly?|yes|yes|  
+|12|What should be the minimum period taken for carving the wax?|less than 15 minutes| |  |yes|
+|13|Would you like to control machine by your mobile phones?|yes|  |yes| |
+|14|Should the machine be portable??|Yes the machine should be portable|yes|  |  |
+|15|Should the left over wax be reused|it should be collected in a container|  |yes|  |
+|16|What should be the weight of the machine?|5-6 kg|  |  |yes|
+
 ### Following was the information obtained through basic research and customer interaction 
 
  |Observation and from Lit.Survey|Requirements|
@@ -40,9 +38,9 @@ a. Machine should be safe.
 
 b.Machine should be user friendly.
 
-c.It should run on electricity.
+c.The machine should be ecofriendly
 
-d.Minimal amount of the time should be required for carving.
+d.The machine should be portable
 
 
 ###  Identify clients objectives:
@@ -50,10 +48,9 @@ d.Minimal amount of the time should be required for carving.
 |sl.no|objectives|
 |-----|-----|
 |1|Safety|
-|2|Durable|
-|3|Cost efficient|
-|4|Userfriendly|
-|5|Time managment| 
+|2|Ecofriendly|
+|3|Userfriendly|
+|5|Portable|
 
 ###  Problem definition version 1.1 basic definition
 Design a wax carving machine which should be safe, durable,userfriendly and its cost should be within 3000 Rs 
@@ -100,4 +97,4 @@ e.The machine should be able to store the reminant wax in a container
 
 
 ###  Problem definition version 1.3
-Design a wax carving machine that should work automatically ,clean the waste particles produced during process and indicate the process completion.
+Design a wax carving machine that should c work automatically ,clean the waste particles produced duriindicate the process completion.
