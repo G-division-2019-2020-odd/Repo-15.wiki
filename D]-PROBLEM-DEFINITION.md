@@ -14,7 +14,7 @@
 |5|How many designs should the machine be able to carve at one time?|1| yes| | |
 |6|What should be the dimensions of the wax carving machine?|2 feet* 2 feet*2 feet| | |yes|
 |7|What should be the budget of the machine ?|less than 3000| | |yes|
-|8|should the machine stop automatically after the completion of process|yes|yes  |  | |
+|8|should the machine stop automatically after the completion of process|yes| |yes| |
 |9|should the machine be covered with the glass such that its operation should be visible?|yes|yes | | |
 |10|what should be the dimensions of wax used|2inX2inX*1in|  |  |yes|
 |11|Should the machine be user friendly?|yes|yes|  |  |
@@ -25,7 +25,7 @@
 |16|Should the left over wax be reused|it should be collected in a container|  |yes|  |
 |17|What should be the weight of the machine?|5-6 kg|  |  |yes|
 |18|What should be the minimum warranty of the machine?|5 years|  |  |yes|
-
+|19|Should the machine be able to withstand any damages and pressure?
 ### Following was the information obtained through basic research and customer interaction 
 
  |Observation and from Lit.Survey|Requirements|
@@ -56,7 +56,7 @@ d.Minimal amount of the time should be required for carving.
 |5|Time managment| 
 
 ###  Problem definition version 1.1 basic definition
-Design a wax carving machine which should carve letter "A".The main objective of the machine should be to carve a single design at a time.
+Design a wax carving machine which should be safe, durable,userfriendly and its cost should be within 3000 Rs 
 
 ### Prioritize the identified design objectives:
 PCC CHART(Pairwise Comparison Chart):
