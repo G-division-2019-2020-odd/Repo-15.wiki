@@ -1,7 +1,7 @@
 # PROBLEM DEFINITION
 ## CASE STUDY
 1. Need Statement:Dearth of skilled labourers in creating wax sculptures is forcing automation to barge in. Various industries are looking forward for an automated solution for these need. 
-2. Designer:Neha, Hemanth, Prajwal, Doddabasappa, 
+2. Designer:Neha, Hemanth,, Doddabasappa,Prajwal 
 3. Clients:Ms.Radhika
 4. Users:For Industrialists
 
