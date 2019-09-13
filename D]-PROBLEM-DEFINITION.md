@@ -50,42 +50,42 @@ d.The machine should be portable
 |1|Safety|
 |2|Ecofriendly|
 |3|Userfriendly|
-|5|Portable|
+|4|Portable|
 
 ###  Problem definition version 1.1 basic definition
-Design a wax carving machine which should be safe, durable,userfriendly and its cost should be within 3000 Rs 
+Design a wax carving machine which should be safe, portable, userfriendly and ecofriendly 
 
 ### Prioritize the identified design objectives:
 PCC CHART(Pairwise Comparison Chart):
 
-|Goals|Safety| Durable |cost efficient| userfriendly|score|
+| Goals | Safety | userfriendly | ecofriendly | portable | score |
 |-----|-----|------|------|------|------|
 |Safety|****|1|1|1|3|
-|Durable|0|****|1|1|2|
-|cost efficient|0|0|****|1|1|
-|userfriendly|0|0|0|****|0|
+|userfriendly|0|****|1|1|2|
+|ecofriendly|0|0|****|1|1|
+|portable|0|0|0|****|0|
 
-Goals can be ranked in order of decreasing value of importance and hence it is safety, durable, cost efficient and userfriendly.
+Goals can be ranked in order of decreasing value of importance and hence it is safety, userfriendly, ecofriendly, and portable. 
 
 
 ### 1.2 Identify constraints:
 
 1.Cost of the wax carving machine should not exceed Rs.3000
 
-2.Size of the wax used should be 2 in*2 in*1 in
+2.Size of the candle used should be 9 inch and it's diameter should be 3 inch 
 
 3.size of the wax carving machine should be 2 feet*2 feet*2 feet
 
 4.The weight of the machine should be 5-6 kg
 
-5.The mimimum period for carving the wax is one month
+5.The minimum period for carving the wax should be 15 minutes.
 
 ###  Problem definition 1.2
-Design a wax carving machine that should have the dimensions as 2 feet*2 feet.The cost of the machine should not exceed Rs.3000. The wax used  should  be of 2 in*2 in*1 in size,The weight of the machine should weigh 5-6 kgs
+Design a wax carving machine that should have the dimensions as 2 feet*2 feet.The cost of the machine should not exceed Rs.3000. The candle used  should be of 9 inch and should have a diameter of 3 inch. The weight of the machine should weigh 5-6 kgs.
 
 ### 1.3 Identify the functions:
 
-a.The machine should work automatically.
+a.The machine should work automatically.s
 
 b.The machine should clean the waste particles automatically
 
