@@ -16,8 +16,7 @@ Design a wax carving machine that should be safe, potable, userfriendly and ecof
 
 * INTERACTION OF USER AND MACHINE:
 
-|USER|MACHINE|
-
+| USER | MACHINE |
 |-----|------|
 
 * GLASS BOX:
