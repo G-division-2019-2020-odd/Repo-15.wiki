@@ -15,7 +15,9 @@ Design a wax carving machine that should be safe, potable, userfriendly and ecof
 * BLACK BOX SYSTEM:
 
 * INTERACTION OF USER AND MACHINE:
+
 |USER|MACHINE|
+
 |-----|------|
 
 * GLASS BOX:
