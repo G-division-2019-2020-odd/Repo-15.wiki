@@ -5,4 +5,7 @@ Design a wax carving machine that should be safe, potable, userfriendly and ecof
 ## LIST OF INPUT AND OUTPUT IN THE SYSTEMS:
 |Inputs|Outputs|
 |-----|-------|
+|Candle wax|Candle carved with letter 'A'|
+|Electrical energy|Mechanical energy|
+|Data(Mobile apps)|Mechanical energy|
 
