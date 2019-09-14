@@ -11,6 +11,7 @@ Design a wax carving machine that should be safe, potable, userfriendly and ecof
 |Data(Mobile apps)|Mechanical energy|
 
 * BLACK BOX SYSTEM:
+https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/BLACK%20BOX.png
 
 * INTERACTION OF USER AND MACHINE:
 
