@@ -21,7 +21,7 @@ Design a wax carving machine that should be safe, potable, userfriendly and ecof
 |-----|------|
 
 * GLASS BOX:
-https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/GLASS%20BOX.png
+/blob/master/GLASS%20BOX.png
 * MEAN TABLE:
 
 * CONCEPT DESIGNS:
