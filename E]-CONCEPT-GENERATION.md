@@ -36,7 +36,7 @@ Design a wax carving machine that should be safe, potable, userfriendly and ecof
 
 |Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|--------|------|-------|------|------|
-|1.|Carving|||| |
+|1.|Carving|gear drives|belt drives|chain drives|rope drives|
 |2.|Cleaning|||||
 |3.|Indication|Beep sound|music|LCD|LED|
 ## * CONCEPT DESIGNS:
