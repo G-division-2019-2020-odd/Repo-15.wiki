@@ -10,11 +10,11 @@ Design a wax carving machine that should be safe, potable, userfriendly and ecof
 |Electrical energy|Mechanical energy|
 |Data(Mobile apps)|Mechanical energy|
 
-* BLACK BOX SYSTEM:
+## * BLACK BOX SYSTEM:
 
 https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/BLACK%20BOX.png
 
-* INTERACTION OF USER AND MACHINE:
+## * INTERACTION OF USER AND MACHINE:
 
 | USER | MACHINE |
 |-----|------|
@@ -26,9 +26,9 @@ https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/BLACK%20BOX.png
 | |Detects that the waste particles are cleant|
 | |Produces a beep sound|
 |switches off the machine| | 
-* GLASS BOX:
+## * GLASS BOX:
 
-* MEAN TABLE:
+## * MORPHOLOGICAL CHART:
 
-* CONCEPT DESIGNS:
+## * CONCEPT DESIGNS:
 
