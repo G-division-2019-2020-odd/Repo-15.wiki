@@ -25,7 +25,10 @@ Design a wax carving machine that should be safe, potable, userfriendly and ecof
 | |Cleans the waste particles|
 | |Detects that the waste particles are cleant|
 | |Produces a beep sound|
-|switches off the machine| | 
+|switches off the machine| |
+
+## FUNCTION TREE:
+![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/FUNCTIONAL%20TREE%202.png) 
 ## * GLASS BOX:
 
 ## * MORPHOLOGICAL CHART:
