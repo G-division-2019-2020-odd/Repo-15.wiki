@@ -1,14 +1,14 @@
 ## PROBLEM DEFINITION:
 
-Design a wax carving machine that should be safe, potable, userfriendly and ecofriendly. The wax carving machine should be able to carve the letter 'A' on a candle of length 9 inch and a diameter of 3 inch.the wax carving machine should work automatically and should clean the waste generated during the carving automatically. The machine should be able to indicate the process completion. The machine should be able to store the reminant wax. The cost of the machine should not exceede Rs.3000 and the size of the machine should be 2 feet * 2 feet * 2 feet, whereas weight of the machine should not be more than 5-6 kg.
+Design a wax carving machine that should be safe, potable, userfriendly and ecofriendly. The wax carving machine should be able to carve the letter 'A' on a candle of length 9 inch and a diameter of 3 inch.the wax carving machine should work automatically and should clean the waste generated during the carving automatically. The machine should be able to indicate the process completion. The machine should be able to store the reminant wax. The cost of the machine should not exceed Rs.3000 and the size of the machine should be 2 feet * 2 feet * 2 feet, whereas weight of the machine should not be more than 5-6 kg.
 
 ## LIST OF INPUT AND OUTPUT IN THE SYSTEMS:
 
 |Inputs|Outputs|
 |-----|-------|
 |Candle wax|Candle carved with letter 'A'|
-|Electrical energy|Mechanical energy|
-|Data(Mobile apps)|Mechanical energy|
+|Electrical energy||
+|Data(switch on and off)|Data|
 
 ## * BLACK BOX SYSTEM:
 ![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/BLACK%20BOX.png)
@@ -37,7 +37,12 @@ Design a wax carving machine that should be safe, potable, userfriendly and ecof
 |Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|--------|------|-------|------|------|
 |1.|Carving|gear drives|belt drives|chain drives|rope drives|
-|2.|Cleaning|||||
+|2.|Cleaning|vacuum|blow pipe|sliding brush|pick and place devices|
 |3.|Indication|Beep sound|music|LCD|LED|
+|4.|Movement of the carving tools|rack and pinion|belt|sliding wheel|linkage mechanism|
+|5.|Holding|C-clamp|Bench vise|centre clamping vise|parallel clamp|
+|6.|Detection|IR sensor|capacitive sensor|ultrasonic sensor|SONAR|
+|7.|storage|Plastic container|stable plastic container|metal plate|conical plastic flask|
+
 ## * CONCEPT DESIGNS:
 
