@@ -30,5 +30,10 @@ https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/BLACK%20BOX.png
 
 ## * MORPHOLOGICAL CHART:
 
+|Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
+|-----|--------|------|-------|------|------|
+|1.|Carving||||
+|2.|Cleaning||||
+|3.|Indication||||
 ## * CONCEPT DESIGNS:
 
