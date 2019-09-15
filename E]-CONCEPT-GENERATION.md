@@ -11,6 +11,7 @@ Design a wax carving machine that should be safe, potable, userfriendly and ecof
 |Data(switch on and off)|Data|
 
 # * BLACK BOX SYSTEM:
+
 ![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/BLACK%20BOX.png)
 
 
@@ -28,10 +29,13 @@ Design a wax carving machine that should be safe, potable, userfriendly and ecof
 |switches off the machine| |
 
 # FUNCTION TREE:
+
 ![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/FUNCTIONAL%20TREE%202.png)
  
 # * GLASS BOX:
+
 ![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/GLASS%20BOX.png)
+
 # * MORPHOLOGICAL CHART:
 
 |Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
