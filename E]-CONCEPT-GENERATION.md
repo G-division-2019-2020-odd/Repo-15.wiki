@@ -2,7 +2,7 @@
 
 Design a wax carving machine that should be safe, potable, userfriendly and ecofriendly. The wax carving machine should be able to carve the letter 'A' on a candle of length 9 inch and a diameter of 3 inch.the wax carving machine should work automatically and should clean the waste generated during the carving automatically. The machine should be able to indicate the process completion. The machine should be able to store the reminant wax. The cost of the machine should not exceed Rs.3000 and the size of the machine should be 2 feet * 2 feet * 2 feet, whereas weight of the machine should not be more than 5-6 kg.
 
-## LIST OF INPUT AND OUTPUT IN THE SYSTEMS:
+# LIST OF INPUT AND OUTPUT IN THE SYSTEMS:
 
 |Inputs|Outputs|
 |-----|-------|
@@ -10,11 +10,11 @@ Design a wax carving machine that should be safe, potable, userfriendly and ecof
 |Electrical energy||
 |Data(switch on and off)|Data|
 
-## * BLACK BOX SYSTEM:
+# * BLACK BOX SYSTEM:
 ![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/BLACK%20BOX.png)
 
 
-## * INTERACTION OF USER AND MACHINE:
+# * INTERACTION OF USER AND MACHINE:
 
 | USER | MACHINE |
 |-----|------|
@@ -27,12 +27,12 @@ Design a wax carving machine that should be safe, potable, userfriendly and ecof
 | |Produces a beep sound|
 |switches off the machine| |
 
-## FUNCTION TREE:
+# FUNCTION TREE:
 ![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/FUNCTIONAL%20TREE%202.png)
  
-## * GLASS BOX:
+# * GLASS BOX:
 ![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/GLASS%20BOX.png)
-## * MORPHOLOGICAL CHART:
+# * MORPHOLOGICAL CHART:
 
 |Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|--------|------|-------|------|------|
@@ -44,5 +44,5 @@ Design a wax carving machine that should be safe, potable, userfriendly and ecof
 |6.|Detection|IR sensor|capacitive sensor|ultrasonic sensor|SONAR|
 |7.|storage|Plastic container|stable plastic container|metal plate|conical plastic flask|
 
-## * CONCEPT DESIGNS:
+# * CONCEPT DESIGNS:
 
