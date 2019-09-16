@@ -29,12 +29,10 @@ Design a wax carving machine that should be safe, potable, userfriendly and ecof
 |switches off the machine| |
 
 # FUNCTION TREE:
-
-![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/FUNCTIONAL%20TREE%202.png)
  
 # * GLASS BOX:
 
-![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/GLASS%20BOX.png)
+
 
 # * MORPHOLOGICAL CHART:
 
