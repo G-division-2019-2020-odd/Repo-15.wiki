@@ -13,4 +13,14 @@
 | 4. | Portable | 3 |
 
 # PUGH CHART:
-| OBJECTIVES | WEIGHTAGE | 
+| OBJECTIVES | WEIGHTAGE | CONCEPT DESIGN 1. | CONCEPT DESIGN 2. | CONCEPT DESIGN 3. | CONCEPT DESIGN 4. |
+|---------|----------|---------|---------|--------|----------|
+| Safety |   |   |   |   |    |
+| Userfriendly |   |   |    |    |   |
+| Ecofriendly |   |    |    |    |   |
+| Portable |   |    |    |    |    |
+
+
+
+
+
