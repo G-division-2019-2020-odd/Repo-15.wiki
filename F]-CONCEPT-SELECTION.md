@@ -19,6 +19,9 @@
 | Userfriendly |   |   |    |    |   |
 | Ecofriendly |   |    |    |    |   |
 | Portable |   |    |    |    |    |
+| + Score |  |   |   |  |   |
+| - score |   |   |   |   |   |
+| Total |   |  |  |   |   |
 
 
 
