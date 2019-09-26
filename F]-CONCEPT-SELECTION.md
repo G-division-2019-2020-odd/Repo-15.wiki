@@ -70,7 +70,6 @@ Signals (tactile, acoustic, electrical, visual, etc.) that must processed from o
 
 ##         CARVING 
 | Interactions | Cleaning | Notifications |
-|-----|------|------|
 |Energy interaction |   |    |
 |Data interaction |  |  |
 |Material interaction |  |  |
@@ -78,7 +77,6 @@ Signals (tactile, acoustic, electrical, visual, etc.) that must processed from o
 
 ##       CLEANING 
 | Interactions | Carving | Notifications |
-|--------|------|-------|
 | Energy interaction |  |   |
 | Data interaction |  |   |
 | Material interaction |  |  |
@@ -86,7 +84,6 @@ Signals (tactile, acoustic, electrical, visual, etc.) that must processed from o
 
 ##      NOtifications
 | Interactions | Carving | Cleaning |
-|--------|------|-------|
 | Energy interaction |   |   |
 | Data interaction |  |   |
 | Material interaction |  |  |
