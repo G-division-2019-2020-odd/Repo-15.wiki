@@ -7,3 +7,7 @@
 # ASSIGN WEIGHTAGE FOR IDENTIFIED OBJECTIVES:
 | Sl.no | Objectives | WEIGHTAGE |
 |-------|---------|---------|
+| 1. | Safety | 9 |
+| 2. | Userfriendly | 6 |
+| 3. | Ecofriendly | 4 |
+| 4. | Portable | 3 |
