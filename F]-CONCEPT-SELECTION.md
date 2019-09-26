@@ -11,3 +11,6 @@
 | 2. | Userfriendly | 6 |
 | 3. | Ecofriendly | 4 |
 | 4. | Portable | 3 |
+
+# PUGH CHART:
+| OBJECTIVES | WEIGHTAGE | 
