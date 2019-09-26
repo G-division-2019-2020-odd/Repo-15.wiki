@@ -24,7 +24,8 @@
 | Total |   |  |  |   |   |
 
 # JUSTIFICATIONS:
-| Concept design No. | Objective | Score given | Justification | 
+| Concept design No. | Objective | Score given | Justification |
+|--------|--------|--------|-------| 
 | 1. | Safety |  |   |
 | 2. | Userfriendly |  |  |  
 | 3. | Ecofriendly |   |  |
