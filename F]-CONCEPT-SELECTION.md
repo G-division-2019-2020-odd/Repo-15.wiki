@@ -27,6 +27,19 @@
 | Concept design No. | Objective | Score given | Justification |
 |--------|--------|--------|-------| 
 | 1. | Safety |  |   |
-| 2. | Userfriendly |  |  |  
-| 3. | Ecofriendly |   |  |
-| 4. | Portable |   |   |   
+|  | Userfriendly |  |  |  
+|  | Ecofriendly |   |  |
+|  | Portable |   |   |
+| 2. | Safety |   |   |
+|   | Userfriendly |   |  |
+|   | Ecofriendly |   |   |
+|   | Portable |  |  |
+| 3. | safety |  |  |
+|  | Userfriendly |   |  |
+|   | Ecofriendly |  |  |
+|   | Portable |   |   |
+| 4. | Safety |  |   |   
+|   | Userfriendly |  |  |
+|  | Ecofriendly |  |   |
+|   | Portable |  |   | 
+   
