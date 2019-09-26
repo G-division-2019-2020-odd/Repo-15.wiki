@@ -41,5 +41,53 @@
 | 4. | Safety |  |   |   
 |   | Userfriendly |  |  |
 |  | Ecofriendly |  |   |
-|   | Portable |  |   | 
+|   | Portable |  |   |
+
+#Selected design is 
+
+##CLUSTERING OF SUB-FUNCTION AND FUNCTIONS IN TO SUBSYSTEM IN FUNCTIONAL TREE:
+
+
+# IDENTIFIED LIST OF SUBSYSTEMS:
+| Sl no. | Subsystem name |
+| 1. | Carving |
+| 2. | Cleaning |
+| 3. | Notifications |
+
+# SYSTEM INTERACTION  DETAILS TABLE ( FOR ALL SUBSYSTEMS )
+
+## INTERACTION DETAILS:
+### Material interactions:
+Solids, liquids and gases that flow from one subsystem to next.
+
+### Energy interactions:
+Energies that must be transmitted or shielded between subsystems.
+
+### Data interactions:
+Signals (tactile, acoustic, electrical, visual, etc.) that must processed from one subsystem to the next.
+
+### Spatial interactions:geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the subsystems
+
+##         CARVING 
+| Interactions | Cleaning | Notifications |
+|Energy interaction |   |    |
+|Data interaction |  |  |
+|Material interaction |  |  |
+|Spatial interaction |   |   |
+
+##       CLEANING 
+| Interactions | Carving | Notifications |
+| Energy interaction |  |   |
+| Data interaction |  |   |
+| Material interaction |  |  |
+|  Spatial interaction |   |  |
+
+##      NOtifications
+| Interactions | Carving | Cleaning |
+| Energy interaction |   |   |
+| Data interaction |  |   |
+| Material interaction |  |  |
+| Spatial interaction |  |   |
+
+ 
    
