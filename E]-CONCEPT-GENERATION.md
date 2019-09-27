@@ -38,10 +38,10 @@ Design a wax carving machine that should be safe, potable, userfriendly and ecof
 
 |Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|--------|------|-------|------|------|
-|1.|Carving|gear drives|belt drives|chain drives|rope drives|
+|1.|Carving| Wax saw blades | wax files|wax ring stick|electric wax carver|
 |2.|Cleaning|vacuum|blow pipe|sliding brush|pick and place devices|
 |3.|Indication|Beep sound|music|LCD|LED|
-|4.|Movement of the carving tools|rack and pinion|belt|sliding wheel|linkage mechanism|
+|4.|Movement of the carving tools|rack and pinion|belt|linkage mechanism|----|
 |5.|Holding|C-clamp|Bench vise|centre clamping vise|parallel clamp|
 |6.|Detection|IR sensor|capacitive sensor|ultrasonic sensor|SONAR|
 |7.|storage|Plastic container|stable plastic container|metal plate|conical plastic flask|
