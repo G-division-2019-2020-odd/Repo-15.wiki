@@ -71,23 +71,23 @@ Signals (tactile, acoustic, electrical, visual, etc.) that must processed from o
 ##         CARVING 
 | Interactions | Cleaning | Notifications |
 |Energy interaction |   |    |
-|Data interaction |  |  |
-|Material interaction |  |  |
-|Spatial interaction |   |   |
+|Data interaction | yes | yes | 
+|Material interaction | yes |  |
+|Spatial interaction | yes | yes | 
 
 ##       CLEANING 
 | Interactions | Carving | Notifications |
 | Energy interaction |  |   |
-| Data interaction |  |   |
-| Material interaction |  |  |
-|  Spatial interaction |   |  |
+| Data interaction | yes | yes  |
+| Material interaction | yes  | no |
+|  Spatial interaction | yes | yes |
 
 ##      NOtifications
 | Interactions | Carving | Cleaning |
 | Energy interaction |   |   |
-| Data interaction |  |   |
-| Material interaction |  |  |
-| Spatial interaction |  |   |
+| Data interaction | yes | yes |
+| Material interaction | no | no |
+| Spatial interaction | yes | yes |
 
  
    
