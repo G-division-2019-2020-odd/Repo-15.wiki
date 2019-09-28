@@ -46,7 +46,7 @@
 #Selected design is 
 
 ##CLUSTERING OF SUB-FUNCTION AND FUNCTIONS IN TO SUBSYSTEM IN FUNCTIONAL TREE:
-
+![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/CORRECT%20FUNCTION%20TREE.png)
 
 # IDENTIFIED LIST OF SUBSYSTEMS:
 | Sl no. | Subsystem name |
