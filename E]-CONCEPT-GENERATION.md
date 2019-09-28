@@ -33,7 +33,7 @@ Design a wax carving machine that should be safe, potable, userfriendly and ecof
 
 # * GLASS BOX:
 
-
+![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/Untitled-1.pdf)
 
 # * MORPHOLOGICAL CHART:
 
