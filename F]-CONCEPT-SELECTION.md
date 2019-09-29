@@ -49,6 +49,7 @@
 ![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/CORRECT%20FUNCTION%20TREE.png)
 
 # IDENTIFIED LIST OF SUBSYSTEMS:
+|---------|---------------|
 | Sl no. | Subsystem name |
 | 1. | Carving |
 | 2. | Cleaning |
@@ -69,6 +70,7 @@ Signals (tactile, acoustic, electrical, visual, etc.) that must processed from o
 ### Spatial interactions:geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the subsystems
 
 ##         CARVING 
+|--------------|----------|---------------|
 | Interactions | Cleaning | Notifications |
 |Energy interaction |   |    |
 |Data interaction | yes | yes | 
@@ -76,6 +78,7 @@ Signals (tactile, acoustic, electrical, visual, etc.) that must processed from o
 |Spatial interaction | yes | yes | 
 
 ##       CLEANING 
+|-----------|-----------|----------------|
 | Interactions | Carving | Notifications |
 | Energy interaction |  |   |
 | Data interaction | yes | yes  |
@@ -83,6 +86,7 @@ Signals (tactile, acoustic, electrical, visual, etc.) that must processed from o
 |  Spatial interaction | yes | yes |
 
 ##      NOtifications
+|--------------|---------|----------|
 | Interactions | Carving | Cleaning |
 | Energy interaction |   |   |
 | Data interaction | yes | yes |
