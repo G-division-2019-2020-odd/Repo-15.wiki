@@ -69,31 +69,28 @@ Signals (tactile, acoustic, electrical, visual, etc.) that must processed from o
 
 ### Spatial interactions:geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the subsystems
 
-##         CARVING 
+##         CARVING
+ 
 | Interactions | Cleaning | Notifications |
-
 |---------|----------|----------|
-
 |Energy interaction | no | no |
 |Data interaction | yes | yes | 
 |Material interaction | yes | no |
 |Spatial interaction | yes | yes | 
 
-##       CLEANING 
+##       CLEANING
+ 
 | Interactions | Carving | Notifications |
-
 |-------|----------|-------|
-
 | Energy interaction | no | no |
 | Data interaction | yes | yes  |
 | Material interaction | yes  | no |
 |  Spatial interaction | yes | yes |
 
 ##      NOtifications
+
 | Interactions | Carving | Cleaning |
-
 |-------|-------------|----------|
-
 | Energy interaction | no | no |
 | Data interaction | yes | yes |
 | Material interaction | no | no |
