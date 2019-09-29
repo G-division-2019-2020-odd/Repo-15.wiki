@@ -15,13 +15,13 @@
 # PUGH CHART:
 | OBJECTIVES | WEIGHTAGE | CONCEPT DESIGN 1. | CONCEPT DESIGN 2. | CONCEPT DESIGN 3. | CONCEPT DESIGN 4. |
 |---------|----------|---------|---------|--------|----------|
-| Safety |   |   |   |   |    |
-| Userfriendly |   |   |    |    |   |
-| Ecofriendly |   |    |    |    |   |
-| Portable |   |    |    |    |    |
-| + Score |  |   |   |  |   |
-| - score |   |   |   |   |   |
-| Total |   |  |  |   |   |
+| Safety |  9 | ++ | DATUM  | ++ | - |
+| Userfriendly | 6  | ++ |  DATUM  | - | + |
+| Ecofriendly | 4  | ++ | DATUM   | ++ | ++ |
+| Portable | 3  | ++ | DATUM | + | + |
+| + Score |  | 44 |---| 29 | 17 |
+| - score |   | 0 |---| 6 | 9 |
+| Total |   | 44 |---| 23 | 8 |
 
 # JUSTIFICATIONS:
 | Concept design No. | Objective | Score given | Justification |
@@ -43,7 +43,7 @@
 |  | Ecofriendly |  |   |
 |   | Portable |  |   |
 
-#Selected design is 
+#Selected design is Concept Design 1
 
 ##CLUSTERING OF SUB-FUNCTION AND FUNCTIONS IN TO SUBSYSTEM IN FUNCTIONAL TREE:
 ![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/CORRECT%20FUNCTION%20TREE.png)
@@ -71,24 +71,30 @@ Signals (tactile, acoustic, electrical, visual, etc.) that must processed from o
 
 ##         CARVING 
 | Interactions | Cleaning | Notifications |
+
 |---------|----------|----------|
-|Energy interaction |   |    |
+
+|Energy interaction | no | no |
 |Data interaction | yes | yes | 
-|Material interaction | yes |  |
+|Material interaction | yes | no |
 |Spatial interaction | yes | yes | 
 
 ##       CLEANING 
 | Interactions | Carving | Notifications |
+
 |-------|----------|-------|
-| Energy interaction |  |   |
+
+| Energy interaction | no | no |
 | Data interaction | yes | yes  |
 | Material interaction | yes  | no |
 |  Spatial interaction | yes | yes |
 
 ##      NOtifications
 | Interactions | Carving | Cleaning |
+
 |-------|-------------|----------|
-| Energy interaction |   |   |
+
+| Energy interaction | no | no |
 | Data interaction | yes | yes |
 | Material interaction | no | no |
 | Spatial interaction | yes | yes |
