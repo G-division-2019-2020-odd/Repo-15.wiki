@@ -49,6 +49,8 @@ Design a wax carving machine that should be safe, potable, userfriendly and ecof
 
 # * CONCEPT DESIGNS:
 
+![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/WhatsApp%20Image%202019-10-04%20at%2012.48.10%20PM%20(2).jpeg)
+
 ![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/WhatsApp%20Image%202019-10-04%20at%2012.48.10%20PM%20(1).jpeg)
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/WhatsApp%20Image%202019-09-27%20at%201.19.44%20PM.jpeg?raw=true)
