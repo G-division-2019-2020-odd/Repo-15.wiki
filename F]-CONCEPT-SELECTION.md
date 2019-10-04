@@ -16,32 +16,32 @@
 | OBJECTIVES | WEIGHTAGE | CONCEPT DESIGN 1. | CONCEPT DESIGN 2. | CONCEPT DESIGN 3. | CONCEPT DESIGN 4. |
 |---------|----------|---------|---------|--------|----------|
 | Safety |  9 | ++ | DATUM  | ++ | - |
-| Userfriendly | 6  | ++ |  DATUM  | - | + |
+| Userfriendly | 6  | ++ |  DATUM  | + | - |
 | Ecofriendly | 4  | ++ | DATUM   | ++ | ++ |
-| Portable | 3  | ++ | DATUM | + | + |
-| + Score |  | 44 |---| 29 | 17 |
-| - score |   | 0 |---| 6 | 9 |
-| Total |   | 44 |---| 23 | 8 |
+| Portable | 3  | ++ | DATUM | - | + |
+| + Score |  | 44 |---| 32 | 11 |
+| - score |   | 0 |---| 3 | 15|
+| Total |   | 44 |---| 29 | -4 |
 
 # JUSTIFICATIONS:
 | Concept design No. | Objective | Score given | Justification |
 |--------|--------|--------|-------| 
-| 1. | Safety |  |   |
-|  | Userfriendly |  |  |  
-|  | Ecofriendly |   |  |
-|  | Portable |   |   |
-| 2. | Safety |   |   |
-|   | Userfriendly |   |  |
-|   | Ecofriendly |   |   |
-|   | Portable |  |  |
-| 3. | safety |  |  |
-|  | Userfriendly |   |  |
-|   | Ecofriendly |  |  |
-|   | Portable |   |   |
-| 4. | Safety |  |   |   
-|   | Userfriendly |  |  |
-|  | Ecofriendly |  |   |
-|   | Portable |  |   |
+| 1. | Safety | 18 |   |
+|  | Userfriendly | 12 |  |  
+|  | Ecofriendly | 8 |  |
+|  | Portable | 6 |   |
+| 2. | Safety |---|---|
+|   | Userfriendly |---|---|
+|   | Ecofriendly |---|---|
+|   | Portable |---|---|
+| 3. | safety | 18 |  |
+|  | Userfriendly | 6 |  |
+|   | Ecofriendly | 8 |  |
+|   | Portable |-3 |   |
+| 4. | Safety | -9 |   |   
+|   | Userfriendly | -6 |  |
+|  | Ecofriendly | 8 |   |
+|   | Portable | 3 |   |
 
 #Selected design is Concept Design 1
 
