@@ -48,13 +48,15 @@ Design a wax carving machine that should be safe, potable, userfriendly and ecof
 |7.|storage|Plastic container|stable plastic container|metal plate|conical plastic flask|
 
 # * CONCEPT DESIGNS:
-## DESIGN 1 👍
-![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/drawing%20VN.png)
+## DESIGN 1 
 
+## DESIGN 2 :
 ![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/WhatsApp%20Image%202019-10-04%20at%2012.48.10%20PM%20(2).jpeg)
 
+## DESIGN 3 :
 ![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/WhatsApp%20Image%202019-10-04%20at%2012.48.10%20PM.jpeg)
 
+## DESIGN 4 :
 ![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/WhatsApp%20Image%202019-10-04%20at%2012.48.10%20PM%20(1).jpeg)
 
 
