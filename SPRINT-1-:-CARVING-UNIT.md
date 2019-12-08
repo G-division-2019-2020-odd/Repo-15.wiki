@@ -10,6 +10,7 @@
 |4.| Arduino Uno |---|---|1|
 |5.| Base |Foam sheet |---| 30cm * 30cm * 2cm | 
 |6.| 12 V adaptor |---|---| 1 |
+|7.| Carving tool | metal |---| 1 |
 
 
 # CIRCUIT DIAGRAM:
