@@ -4,4 +4,4 @@
 |1.|Buzzer|Magnet| -- |one|Alarm|
 
 # FLOW CHART
-![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/BUZZER.docx)
+![](https://github.com/G-division-2019-2020-odd/Repo-15/blob/master/BUZZER1.docx)
