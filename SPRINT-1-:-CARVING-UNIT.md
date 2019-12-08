@@ -8,7 +8,7 @@
 |2.| cnc stepper motor driver |---|A4988(8-55V DC)|1|
 |3.| cnc shield |---|---| 1 |  
 |4.| Arduino Uno |---|---|1|
-|5.| Base |Foam sheet |---| 30cm*30cm*2cm | 
+|5.| Base |Foam sheet |---| 30cm * 30cm * 2cm | 
 |6.| 12 V adaptor |---|---| 1 |
 
 
