@@ -4,10 +4,12 @@
 
 |SL.no|Part Name|Material used|Description about the part|Quantity|
 |---|---------|----------|----------------|-----------|
-|1.|Stepper motor|---|NEMA17(5V)|3|
-|2.|Motor driver|---|A4988(8-55V DC)|1|
-|3.|IR sensor|---|3-5V|
-
+|1.| cd drive |---|NEMA17(5V)|2|
+|2.| cnc stepper motor driver |---|A4988(8-55V DC)|1|
+|3.| cnc shield |---|---| 1 |  
+|4.| Arduino Uno |---|---|1|
+|5.| Base |Foam sheet |---| 30cm*30cm*2cm | 
+|6.| 12 V adaptor |---|---| 1 |
 
 
 # CIRCUIT DIAGRAM:
