@@ -7,7 +7,7 @@
 
 |Slno.| Questions | Answers | Objective | Function | Constraints |
 |-----|-----------|---------|-----------|----------|-------------|
-|1|What design should the wax carving machine be able to carve?|'A' Shape| |yes| |
+|1|What design should the wax carving machine be able to carve?|Right angled triangle| |yes| |
 |2|What should be the shape of the wax that has to be used?|candle| | | yes|
 |3|Should the machine work automatically?|yes| |yes| | |
 |4| Should the machine clean the waste particles automatically?|yes| |yes| |
@@ -91,10 +91,10 @@ b.The machine should clean the waste particles automatically
 
 c.The machine should indicate the process completion
 
-d.The machine should be able to carve the letter 'A'
+d.The machine should be able to carve a right angled triangle
 
 e.The machine should be able to store the reminant wax in a container
 
 
 ###  Problem definition version 1.3
-Design a wax carving machine that should be safe, portable, userfriendly and ecofriendly. The wax carving machine should be able to carve the letter 'A' on a candle of length 9 inch and a diameter of 3 inch.the wax carving machine should work automatically and should clean the waste generated during the carving automatically. The machine should be able to indicate the process completion. The machine should be able to store the reminant wax. The cost of the machine should not exceede Rs.3000 and the size of the machine should be 2feet*2feet*2feet, whereas weight of the machine should not be more than 5-6 kg.  
+Design a wax carving machine that should be safe, portable, userfriendly and ecofriendly. The wax carving machine should be able to carve a right angled triangle  on a candle of length 9 inch and a diameter of 3 inch.the wax carving machine should work automatically and should clean the waste generated during the carving automatically. The machine should be able to indicate the process completion. The machine should be able to store the reminant wax. The cost of the machine should not exceede Rs.3000 and the size of the machine should be 2feet*2feet*2feet, whereas weight of the machine should not be more than 5-6 kg.  
